@@ -1,0 +1,4 @@
+@import "tailwindcss";
+h1{
+    text-shadow: 2px 3px 0px  #c792a1;
+}
