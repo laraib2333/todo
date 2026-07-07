@@ -9,9 +9,9 @@ function App() {
   // Step 2: Function to add items
   const addList = (event) => {
     event.preventDefault();
-    if (todo.trim() === '') return; // Prevent adding empty tasks
-    setTodos([...todos, todo]); // Add the new task
-    setTodo(''); // Clear the input field
+    if (todo.trim() === '') return; 
+    setTodos([...todos, todo]);
+    setTodo('');
   };
 
   // Step 3: Function to delete an item by its index
