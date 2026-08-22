@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import './index.css';
 
 function App() {
   // Step 1: Initialize state as an empty array
